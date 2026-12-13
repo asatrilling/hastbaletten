@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0K26GD36T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z0K26GD36T');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentkort – ge bort ridglädje | Hästbaletten · Lena Lilja</title>
+<meta name="description" content="Köp ett presentkort hos Hästbaletten – Lena Lilja. Perfekt julklapp: dressyrlektioner eller Sitsprofilen med tryckmattan. Fyll i, betala med Swish och skriv ut direkt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=30">
+<link rel="icon" type="image/jpeg" href="assets/logga.jpg">
+<link rel="canonical" href="https://lenalilja.se/presentkort.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hästbaletten – Lena Lilja">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Presentkort – ge bort ridglädje | Hästbaletten">
+<meta property="og:description" content="Köp ett presentkort hos Hästbaletten – Lena Lilja. Perfekt julklapp: dressyrlektioner eller Sitsprofilen. Fyll i, betala med Swish och skriv ut direkt.">
+<meta property="og:url" content="https://lenalilja.se/presentkort.html">
+<meta property="og:image" content="https://lenalilja.se/assets/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+/* ===== Presentkort-specifik stil ===== */
+.pk-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+@media(max-width:900px){.pk-wrap{grid-template-columns:1fr;gap:28px}}
+
+/* --- Formulär/panel --- */
+.pk-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.pk-panel h2{font-size:1.5rem;margin-bottom:.15em}
+.pk-field{margin:0 0 18px}
+.pk-field label{display:block;font-weight:600;font-size:.92rem;color:var(--ink);margin-bottom:6px}
+.pk-field input,.pk-field select{
+  width:100%;font-family:var(--sans);font-size:1rem;color:var(--text);
+  padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;
+}
+.pk-field input:focus,.pk-field select:focus{outline:none;border-color:var(--leather)}
+.pk-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pk-hint{font-size:.82rem;color:var(--muted);margin-top:6px}
+
+/* --- Swish-ruta --- */
+.pk-swish{margin-top:22px;background:var(--ink);color:#fff;border-radius:14px;padding:22px;text-align:center}
+.pk-swish h3{color:#fff;font-size:1.25rem;margin-bottom:4px}
+.pk-swish .amount{font-family:var(--serif);font-size:2.3rem;color:#E7C07E;line-height:1.1;margin:6px 0 2px}
+.pk-swish .num{font-size:1.35rem;font-weight:600;letter-spacing:.02em;margin:10px 0 2px}
+.pk-swish .msg{font-size:.9rem;color:var(--muted-lt)}
+.pk-swish img{width:200px;height:200px;background:#fff;border-radius:12px;padding:8px;margin:14px auto 6px;display:block}
+.pk-steps{list-style:none;margin:16px 0 0;padding:0;text-align:left;font-size:.92rem;color:var(--muted-lt)}
+.pk-steps li{position:relative;padding:4px 0 4px 30px;line-height:1.5}
+.pk-steps li .n{position:absolute;left:0;top:4px;width:21px;height:21px;border-radius:50%;background:#E7C07E;color:#22302A;font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center}
+
+.pk-print{margin-top:20px;width:100%;justify-content:center;font-size:1.05rem}
+
+/* --- Själva presentkortet (förhandsvisning + utskrift) --- */
+.pk-stage{position:sticky;top:94px}
+@media(max-width:900px){.pk-stage{position:static}}
+.cert{
+  background:
+    radial-gradient(circle at 20% 0%, #fffdf8 0%, #f7f1e4 55%, #f1e8d6 100%);
+  border:2px solid #d9c9a4;
+  border-radius:10px;
+  box-shadow:0 14px 40px rgba(34,48,42,.16);
+  padding:34px 40px 28px;
+  position:relative;
+  min-height:420px;
+  display:flex;flex-direction:column;
+}
+.cert::before{
+  content:"";position:absolute;inset:11px;border:1px solid #cdb986;border-radius:6px;pointer-events:none;
+}
+.cert__title{
+  font-family:"Pinyon Script",cursive;color:#9a7636;
+  font-size:clamp(2.6rem,6vw,3.8rem);line-height:1;text-align:center;margin:2px 0 18px;
+}
+.cert__lines{margin:2px 0 14px}
+.cert__lines .line{display:flex;align-items:flex-end;gap:12px;margin:0 0 12px}
+.cert__lines .lbl{font-family:var(--serif);font-size:1.1rem;color:#4a4030;min-width:58px}
+.cert__lines .val{
+  flex:1;border-bottom:1.5px solid #c3ac78;min-height:1.6em;
+  font-family:var(--serif);font-style:italic;font-size:1.15rem;color:#2a2416;padding:0 4px 2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.cert__gift{
+  font-family:var(--serif);font-size:clamp(1rem,2.1vw,1.25rem);color:#3a3326;line-height:1.5;
+  margin:6px 0 auto;text-align:center;
+}
+.cert__gift b{color:#8a6636}
+.cert__gift-brand{color:#8a6636;font-weight:700;font-size:1.06em;display:inline-block;margin-top:2px}
+.cert__foot{display:flex;align-items:center;gap:16px;margin-top:14px}
+.cert__logo{width:84px;height:auto;flex:none;mix-blend-mode:multiply}
+.cert__sign{font-family:var(--sans);line-height:1.3}
+.cert__sign .n{font-family:var(--serif);font-size:1.15rem;color:#2a2416}
+.cert__sign .b{font-size:.72rem;letter-spacing:.2em;color:#8a6636;font-weight:600;margin:1px 0 4px}
+.cert__sign .s{font-size:.68rem;color:#6b6150;max-width:42ch}
+.cert__sign .c{font-size:.7rem;color:#6b6150;margin-top:3px}
+.cert__valid{text-align:center;font-size:.6rem;color:#9b9079;letter-spacing:.02em;margin-top:12px}
+
+.pk-note{font-size:.82rem;color:var(--muted);margin-top:12px;text-align:center}
+
+/* ===== Jultema – "som ett paket" (lätt att ta bort efter jul: detta block + .jul-bow i markup + julraden i JS) ===== */
+.pk-jul{display:flex;align-items:center;gap:10px;margin:4px 0 2px;font-weight:600;font-size:.95rem;color:var(--ink);cursor:pointer}
+.pk-jul input{width:auto;margin:0;accent-color:var(--leather)}
+.jul-bow{display:none;position:absolute;top:6px;left:50%;transform:translateX(-50%);width:112px;height:auto;pointer-events:none;z-index:3}
+.cert.jul .jul-bow{display:block}
+.jul-sprig{display:none;position:absolute;top:34px;width:92px;height:auto;opacity:.95;pointer-events:none;z-index:1}
+.jul-sprig.left{left:calc(50% - 134px);transform:rotate(-5deg)}
+.jul-sprig.right{right:calc(50% - 134px);transform:scaleX(-1) rotate(-5deg)}
+.jul-star{display:none;position:absolute;pointer-events:none;z-index:1;opacity:.55}
+.cert.jul .jul-sprig,.cert.jul .jul-star{display:block}
+.cert.jul .cert__title{margin-top:58px}
+.cert.jul{
+  background:
+    repeating-linear-gradient(135deg, rgba(200,162,74,.055) 0 16px, rgba(0,0,0,0) 16px 32px),
+    radial-gradient(circle at 20% 0%, #fffdf8 0%, #f7f1e4 55%, #f1e8d6 100%);
+}
+.cert.jul .cert__lines .lbl{min-width:92px;color:#9c3b2a}
+
+/* ===== Utskrift: bara kortet, liggande A4 ===== */
+@media print{
+  @page{size:A4 landscape;margin:14mm}
+  body *{visibility:hidden!important}
+  #printArea,#printArea *{visibility:visible!important}
+  #printArea{position:absolute;left:0;top:0;width:100%}
+  .cert{box-shadow:none;border:2px solid #cdb986;aspect-ratio:auto;height:180mm;max-height:180mm}
+  .pk-note{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/logga.jpg" alt="Hästbaletten – Lena Lilja" class="brand__logo">
+    </a>
+    <button class="nav__toggle" aria-label="Meny" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav__links">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="sadlar.html">Sadlar till salu</a></li>
+      <li><a href="sadelprovning.html">Sadelprovning</a></li>
+      <li><a href="kurser.html">Kurser &amp; träning</a></li>
+      <li><a href="kalender.html">Kalender</a></li>
+      <li><a href="om.html">Om Lena</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li class="nav__cta"><a class="btn btn--primary" href="sadelprovning.html#boka">Boka provning</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">Presentkort</span>
+    <h1>Ge bort ridglädje</h1>
+    <p>En perfekt julklapp till ryttaren du tycker om – dressyrlektioner eller en Sitsprofil med tryckmattan hos Lena Lilja. Fyll i, betala med Swish och skriv ut presentkortet direkt hemma.</p>
+  </div>
+</section>
+
+<!-- ===== BYGG DITT PRESENTKORT ===== -->
+<section class="section bg-cream">
+  <div class="container">
+    <div class="pk-wrap">
+
+      <!-- Panel: fyll i + betala -->
+      <div>
+        <div class="pk-panel">
+          <h2>Skapa ditt presentkort</h2>
+          <p style="color:var(--muted);margin-bottom:22px">Fyll i uppgifterna – kortet uppdateras direkt till höger.</p>
+
+          <div class="pk-row">
+            <div class="pk-field">
+              <label for="fTill">Till</label>
+              <input type="text" id="fTill" placeholder="Mottagarens namn" maxlength="34" autocomplete="off">
+            </div>
+            <div class="pk-field">
+              <label for="fFran">Från</label>
+              <input type="text" id="fFran" placeholder="Ditt namn" maxlength="34" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="pk-row">
+            <div class="pk-field">
+              <label for="fTyp">Presentkortet avser</label>
+              <select id="fTyp">
+                <option value="dressyrlektion" data-pris="800">Dressyrlektion (30 min)</option>
+                <option value="sitsprofil" data-pris="800">Sitsprofilen med tryckmattan (30 min)</option>
+              </select>
+            </div>
+            <div class="pk-field">
+              <label for="fAntal">Antal</label>
+              <select id="fAntal">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+              </select>
+            </div>
+          </div>
+          <p class="pk-hint">Pris: 800 kr per tillfälle (30 min). Lämna namnfälten tomma om du hellre vill skriva för hand.</p>
+
+          <label class="pk-jul"><input type="checkbox" id="fJul" checked> Julklappsläge – rosett &amp; "God jul"-hälsning på kortet</label>
+
+          <!-- Swish -->
+          <div class="pk-swish">
+            <h3>Betala med Swish</h3>
+            <div class="amount" id="sAmount">800 kr</div>
+            <img id="sQr" src="assets/presentkort/swish-qr-1.png" alt="Swish QR-kod för betalning">
+            <div class="num">123 075 18 18</div>
+            <div class="msg">Mottagare: Hästbaletten · Meddelande: Presentkort</div>
+            <ul class="pk-steps">
+              <li><span class="n">1</span>Skanna QR-koden med din telefon, eller öppna Swish och betala till numret ovan.</li>
+              <li><span class="n">2</span>Skriv ut presentkortet med knappen nedan (eller spara som PDF).</li>
+              <li><span class="n">3</span>Mejla gärna <a href="mailto:info@lenalilja.se" style="color:#E7C07E">info@lenalilja.se</a> så vet Lena om köpet och kontaktar mottagaren för att boka in tiderna.</li>
+            </ul>
+          </div>
+
+          <button type="button" class="btn btn--primary pk-print" onclick="window.print()">Skriv ut presentkortet</button>
+        </div>
+      </div>
+
+      <!-- Förhandsvisning / utskriftsyta -->
+      <div class="pk-stage">
+        <div id="printArea">
+          <div class="cert" id="cert">
+            <svg class="jul-bow" viewBox="0 0 160 118" aria-hidden="true">
+              <!-- band som hänger ner, med klippta (V) ändar -->
+              <path d="M75 58 C 71 80, 63 94, 53 115 L63 107 L70 117 L84 63 Z" fill="#b1872f"/>
+              <path d="M85 58 C 89 80, 97 94, 107 115 L97 107 L90 117 L76 63 Z" fill="#c69a3e"/>
+              <!-- vänster ögla -->
+              <path d="M80 55 C 60 33, 22 29, 12 44 C 5 54, 13 65, 31 63 C 51 61, 69 58, 80 55 Z" fill="#d7b157"/>
+              <!-- höger ögla -->
+              <path d="M80 55 C 100 33, 138 29, 148 44 C 155 54, 147 65, 129 63 C 109 61, 91 58, 80 55 Z" fill="#d7b157"/>
+              <!-- öglornas inre veck (mörkare, ger djup) -->
+              <path d="M80 55 C 64 51, 46 53, 36 61 C 54 59, 70 58, 80 58 Z" fill="#a9802f"/>
+              <path d="M80 55 C 96 51, 114 53, 124 61 C 106 59, 90 58, 80 58 Z" fill="#a9802f"/>
+              <!-- knut -->
+              <rect x="72" y="45" width="16" height="23" rx="6" fill="#c69a3e"/>
+              <path d="M72 52 h16 M72 61 h16" stroke="#8f6a24" stroke-width="1" opacity=".45"/>
+            </svg>
+            <svg class="jul-sprig left" viewBox="0 0 92 50" aria-hidden="true">
+              <g stroke="#5f7d62" stroke-width="2" stroke-linecap="round" fill="none">
+                <path d="M90 25 L6 25"/>
+                <path d="M78 25 L70 15"/><path d="M78 25 L70 35"/>
+                <path d="M66 25 L57 13"/><path d="M66 25 L57 37"/>
+                <path d="M54 25 L45 12"/><path d="M54 25 L45 38"/>
+                <path d="M42 25 L34 13"/><path d="M42 25 L34 37"/>
+                <path d="M30 25 L23 16"/><path d="M30 25 L23 34"/>
+                <path d="M18 25 L12 18"/><path d="M18 25 L12 32"/>
+              </g>
+              <circle cx="22" cy="25" r="3.3" fill="#9c3b2a"/>
+              <circle cx="33" cy="25" r="2.7" fill="#c8a24a"/>
+              <circle cx="14" cy="25" r="2.4" fill="#9c3b2a"/>
+            </svg>
+            <svg class="jul-sprig right" viewBox="0 0 92 50" aria-hidden="true">
+              <g stroke="#5f7d62" stroke-width="2" stroke-linecap="round" fill="none">
+                <path d="M90 25 L6 25"/>
+                <path d="M78 25 L70 15"/><path d="M78 25 L70 35"/>
+                <path d="M66 25 L57 13"/><path d="M66 25 L57 37"/>
+                <path d="M54 25 L45 12"/><path d="M54 25 L45 38"/>
+                <path d="M42 25 L34 13"/><path d="M42 25 L34 37"/>
+                <path d="M30 25 L23 16"/><path d="M30 25 L23 34"/>
+                <path d="M18 25 L12 18"/><path d="M18 25 L12 32"/>
+              </g>
+              <circle cx="22" cy="25" r="3.3" fill="#9c3b2a"/>
+              <circle cx="33" cy="25" r="2.7" fill="#c8a24a"/>
+              <circle cx="14" cy="25" r="2.4" fill="#9c3b2a"/>
+            </svg>
+            <svg class="jul-star" style="top:118px;left:34px;width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#c8a24a"/></svg>
+            <svg class="jul-star" style="top:152px;right:150px;width:11px;height:11px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#c8a24a"/></svg>
+            <svg class="jul-star" style="bottom:116px;left:52px;width:13px;height:13px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#c8a24a"/></svg>
+            <div class="cert__title">Presentkort</div>
+            <div class="cert__lines">
+              <div class="line"><span class="lbl" id="lblTill">Till:</span><span class="val" id="cTill"></span></div>
+              <div class="line"><span class="lbl" id="lblFran">Från:</span><span class="val" id="cFran"></span></div>
+            </div>
+            <div class="cert__gift">Du får <b><span id="cAntal">1</span> <span id="cTyp">dressyrlektion</span></b> hos<br><span class="cert__gift-brand">Lena Lilja – Hästbaletten</span></div>
+            <div class="cert__foot">
+              <img class="cert__logo" src="assets/logga.jpg" alt="Hästbaletten">
+              <div class="cert__sign">
+                <div class="n">Lena Lilja</div>
+                <div class="b">HÄSTBALETTEN</div>
+                <div class="s">Diplomerad B-tränare dressyr · MSv · C-domare · auktoriserad sadeltekniker för Amerigo &amp; Equipe</div>
+                <div class="c">www.lenalilja.se · info@lenalilja.se · 070-672 70 37</div>
+              </div>
+            </div>
+            <div class="cert__valid">Presentkortet gäller i 12 månader från köpdatum.</div>
+          </div>
+        </div>
+        <p class="pk-note">Så här kommer presentkortet att se ut. Det skrivs ut i liggande A4.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA-BAND ===== -->
+<section class="section--tight bg-cream">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Frågor om presentkort?</h2>
+        <p>Vill du ha ett presentkort på ett annat belopp, eller ha det hemskickat? Hör av dig så löser vi det.</p>
+      </div>
+      <a class="btn btn--primary" href="kontakt.html">Kontakta Lena</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img loading="lazy" decoding="async" src="assets/logga.jpg" alt="Hästbaletten – Lena Lilja" style="width:132px;height:auto;background:#fff;border-radius:12px;padding:10px 12px;display:block;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.18)">
+        <span class="brand__name" style="font-family:var(--serif);font-size:1.5rem">Hästbaletten</span>
+        <p style="margin-top:10px">Sadelutprovning, sadelförsäljning och dressyrträning med Lena Lilja. Precision, lätthet och elegans.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/lilja.lena/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Zm6.2-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0Z"/></svg></a>
+          <a href="https://www.facebook.com/hastbalett" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.29-.04-1.3-.13-2.47-.13-2.44 0-4.11 1.49-4.11 4.22v2.36H7.7V13h2.72v8h3.08Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Sidor</h4>
+        <ul>
+          <li><a href="sadlar.html">Sadlar till salu</a></li>
+          <li><a href="sadelprovning.html">Sadelprovning</a></li>
+          <li><a href="kurser.html">Kurser &amp; träning</a></li>
+          <li><a href="kalender.html">Kalender</a></li>
+          <li><a href="presentkort.html">Presentkort</a></li>
+          <li><a href="om.html">Om Lena</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li>Frösthult Gästre 14<br>749 72 Fjärdhundra</li>
+          <li><a href="tel:+46706727037">070-672 70 37</a></li>
+          <li><a href="mailto:info@lenalilja.se">info@lenalilja.se</a></li>
+          <li>Telefontid: mån–fre 8:30–10:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Hästbaletten – Lena Lilja</span>
+      <span>Precision · lätthet · elegans</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=2"></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+(function(){
+  var fTill=document.getElementById('fTill'),
+      fFran=document.getElementById('fFran'),
+      fTyp=document.getElementById('fTyp'),
+      fAntal=document.getElementById('fAntal'),
+      cTill=document.getElementById('cTill'),
+      cFran=document.getElementById('cFran'),
+      cAntal=document.getElementById('cAntal'),
+      cTyp=document.getElementById('cTyp'),
+      sAmount=document.getElementById('sAmount'),
+      sQr=document.getElementById('sQr'),
+      fJul=document.getElementById('fJul'),
+      cert=document.getElementById('cert'),
+      lblTill=document.getElementById('lblTill'),
+      lblFran=document.getElementById('lblFran');
+
+  var NAMN={dressyrlektion:['dressyrlektion','dressyrlektioner'],
+            sitsprofil:['Sitsprofil med tryckmattan','Sitsprofiler med tryckmattan']};
+
+  function kr(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' kr';}
+
+  function update(){
+    var antal=parseInt(fAntal.value,10)||1;
+    var typ=fTyp.value;
+    var pris=parseInt(fTyp.options[fTyp.selectedIndex].getAttribute('data-pris'),10)||800;
+    cTill.textContent=fTill.value.trim();
+    cFran.textContent=fFran.value.trim();
+    cAntal.textContent=antal;
+    cTyp.textContent=(antal===1?NAMN[typ][0]:NAMN[typ][1]);
+    sAmount.textContent=kr(antal*pris);
+    sQr.src='assets/presentkort/swish-qr-'+antal+'.png';
+    sQr.alt='Swish QR-kod för '+kr(antal*pris);
+  }
+  function jul(){
+    var on=fJul.checked;
+    cert.classList.toggle('jul',on);
+    lblTill.textContent = on ? 'God jul:' : 'Till:';
+    lblFran.textContent = on ? 'Önskar:' : 'Från:';
+  }
+  [fTill,fFran,fTyp,fAntal].forEach(function(el){
+    el.addEventListener('input',update); el.addEventListener('change',update);
+  });
+  fJul.addEventListener('change',jul);
+  update(); jul();
+})();
+</script>
+</body>
+</html>
