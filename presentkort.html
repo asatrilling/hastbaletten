@@ -123,19 +123,25 @@
 }
 .cert.jul .cert__lines .lbl{min-width:92px;color:#9c3b2a}
 
-/* ===== Utskrift: bara kortet, liggande A4 ===== */
+/* ===== Utskrift: bara kortet, liggande A4, EN sida ===== */
 @media print{
-  @page{size:A4 landscape;margin:14mm}
-  body *{visibility:hidden!important}
-  #printArea,#printArea *{visibility:visible!important}
-  #printArea{position:absolute;left:0;top:0;width:100%}
-  /* Platt, ljus botten vid utskrift – ränder/gradient blir annars mörka i skrivaren */
+  @page{size:A4 landscape;margin:10mm}
+  html,body{margin:0!important;padding:0!important;background:#fff!important;height:auto!important}
+  /* göm allt utom själva kortet (annars blir det flera sidor) */
+  .site-header,.page-hero,.pk-panel,.pk-note,.cta-band,.section--tight,.site-footer{display:none!important}
+  .section{padding:0!important;margin:0!important;background:#fff!important;border:0!important}
+  .container{max-width:none!important;width:auto!important;padding:0!important;margin:0!important}
+  .pk-wrap{display:block!important;gap:0!important}
+  .pk-stage{position:static!important;top:auto!important}
+  #printArea{position:static!important;width:100%!important;margin:0!important}
+  /* platt ljus botten + skriv ut exakt som förhandsvisningen */
   .cert,.cert.jul{
     background:#fffdf8!important;
-    -webkit-print-color-adjust:exact;print-color-adjust:exact;
-    box-shadow:none;border:2px solid #cdb986;aspect-ratio:auto;height:180mm;max-height:180mm;
+    -webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;
+    box-shadow:none!important;border:2px solid #cdb986!important;
+    aspect-ratio:auto!important;height:178mm!important;max-height:178mm!important;
+    page-break-inside:avoid;break-inside:avoid;
   }
-  .pk-note{display:none}
 }
 </style>
 </head>
