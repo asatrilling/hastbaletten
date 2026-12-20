@@ -129,7 +129,12 @@
   body *{visibility:hidden!important}
   #printArea,#printArea *{visibility:visible!important}
   #printArea{position:absolute;left:0;top:0;width:100%}
-  .cert{box-shadow:none;border:2px solid #cdb986;aspect-ratio:auto;height:180mm;max-height:180mm}
+  /* Platt, ljus botten vid utskrift – ränder/gradient blir annars mörka i skrivaren */
+  .cert,.cert.jul{
+    background:#fffdf8!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
+    box-shadow:none;border:2px solid #cdb986;aspect-ratio:auto;height:180mm;max-height:180mm;
+  }
   .pk-note{display:none}
 }
 </style>
